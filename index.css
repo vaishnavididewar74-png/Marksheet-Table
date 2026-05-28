@@ -1,0 +1,44 @@
+
+					.a{ font-size:27px; padding:0% 0% 0% 0%; color:#F157AF; font-weight:bold; }
+						.b{ font-size:27px; padding:0% 0% 0% 20%; font-family: 'Mea Culpa', cursive;  color:#F157AF; font-weight:bold; }
+						.c{ font-size:27px;padding:0% 0% 0% 0%; font-family: 'Mea Culpa', cursive; color:#F157AF; font-weight:bold; }
+						.d{ font-family: 'Bokor', system-ui; font-weight:bold; margin:0% 0% 0% 20%; }
+						.e{ font-size:25px; padding:0% 0% 0% 12.5%;  color:#F157AF; font-weight:bold; }
+						.f{ font-size:20px; padding:0% 0% 0% 2.5%;  color:#F157AF; font-weight:bold; }
+						.g{ font-size:13px;text-align:left; }
+							.h{ border:1px solid black; border-collapse:collapse; }
+						.i{ background-color:lightblue; border:1px solid black; border-collapse:collapse; }
+						.j{ padding:.0.5px 3px 0.5px 3px; border:1px solid black; border-collapse:collapse; }
+						.k{ padding:0.5px 23.4px 0.5px 23.4px; border:1px solid black; border-collapse:collapse; }
+						.l{ font-weight:bold; padding:8% 0%; }
+						.m{  padding:3% 0%; }
+						.n{ font-size:19px; font-weight:bold; padding:0% 0% 0% 2.5%; }
+						.o{ font-size:24px; font-weight:bold; padding:0% 0% 0% 34%; }
+						.p{ font-size:24px; font-weight:bold; padding:0% 0% 0% 10%; }
+						.q{ background-color:lightblue; }
+						.r{ border:1px solid black; border-collapse:collapse; padding:1% 0%; text-align:left; padding-left:3%; }
+						.s{  padding:2% 0%; }
+						.t{ border:1px solid black; border-collapse:collapse; text-align:left; }
+						.u{ padding:5% 0%; }
+						.v{ padding:6% 0%; }
+						.w{ border:1px solid black;border-collapse:collapse; padding-bottom:18%; text-align:left; padding-left:3%; }
+						.x{ font-weight:bold; }
+						.y{ font-size:17px; padding-left:1%; }
+						.z{ font-weight:bold; text-align:left; }
+						.A{ float:left;  padding:0% 0% 0% 93%; }
+						.B{ font-size:17px; padding-left:10%; }
+						.C{ font-size:17px; padding-left:15%; }
+						.D{ padding:0px 46px 0px 46px;border:1px solid black;border-collapse:collapse;  }
+						.E{float:right; margin-right:2%;}
+						.F{float:right; margin:4% 6% 0% 5%}
+						.G{font-size:22px;}
+						.H{float:right; margin:4% 0% 0% 6%}
+						.I{float:right;  margin:4% 0% 0% 0% font-size:12px;}
+						.J{float:right;  margin:4% 0% 0% 0% font-size:12px;}
+						.K{border-radius:110px;  height:110px; width:110px;}
+						.L{height:100px; width:150px;}
+						.M{height:110px; width:110px;}
+						.N{font-weight:bold; text-align:left;}
+						.O{ height:110px; width:110px; }
+						.P{ border-radius:100px;  float:left}
+						
